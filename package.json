@@ -1,0 +1,17 @@
+{
+  "name": "api-rest-graphql-rxdb",
+  "version": "1.0.0",
+  "description": "TP6 SOA - API REST + GraphQL avec RxDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "graphql": "^16.8.1",
+    "graphql-http": "^1.22.0",
+    "lokijs": "^1.5.12",
+    "rxdb": "^17.1.0",
+    "rxjs": "^7.8.1"
+  }
+}
